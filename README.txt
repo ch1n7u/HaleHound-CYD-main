@@ -42,7 +42,7 @@
 
 # HaleHound-CYD
 
-**ESP32-DIV HaleHound Edition for Cheap Yellow Display**
+**ESP32-DIV HaleHound Edition**
 
 Version **v3.1.0 CYD Edition** | By [JesseCHale](https://github.com/JesseCHale)
 

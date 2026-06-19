@@ -1,6 +1,6 @@
 # HaleHound-CYD (Modified Edition)
 
-**ESP32-DIV HaleHound Edition for Cheap Yellow Display**  
+**ESP32-DIV HaleHound Edition**  
 *Modified and Maintained by CH1N7U | Base Firmware v3.1.0*
 
 [![PlatformIO](https://img.shields.io/badge/PlatformIO-Build-brightgreen.svg)](https://platformio.org/)
